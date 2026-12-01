@@ -1,112 +1,80 @@
-# Why Kenyan agriculture projects reported delays or missed targets since 2020, and whether the indicators show it
+# Why did Kenyan agriculture projects report delays or missed targets since 2020, and do the indicators show the shortfalls?
 
-*Evidence summary from the MEL evidence base (search index and indicator tracker both refreshed 2026-11-23). Filters: country = Kenya, year from 2020.*
+> Example answer from the [Kenya starter pack](../starter/kenya-agriculture/README.md), asked in Claude Code on 30 November 2026 with only the question below. The layout is what every answer gets. Answers vary a little between runs. Every citation links to the report, at the page cited, so each finding can be checked.
+>
+> *What are the most common reasons Kenyan agriculture projects reported delays or missed targets since 2020, and do the indicators show the shortfalls?*
 
-**Short answer:** The reasons given most often were slow procurement and payments, weak implementing capacity and coordination, and slow start-up or poor sequencing. One World Bank project was badly delayed by land acquisition. COVID-19 and other shocks also appear. The indicator tracker only partly shows the shortfalls. Only 3 of the 9 cited projects have usable tracker data, all from the African Development Bank (AfDB). The reports confirmed 6 of the 12 tracker figures checked. In three cases the tracker showed a target as met or exceeded when the reports show a shortfall.
+Evidence: report index built 26 Nov 2026; indicator tracker updated 26 Nov 2026. The library holds about a dozen Kenya-linked agriculture projects. "Most common" below means the causes that come up across several projects. It is not a statistical count.
 
-**Notes on citations:** None of the documents give a sample size, so every citation reads "n not reported". The phases are as the reports label them; "other" mostly means a progress report.
+## Short answer
 
-## 1. Themes, with Kenya examples
+- **Slow government and fiduciary processes were the most common cause.** This covers late loan signing and ratification, slow procurement, weak contract management and late audits. It appears in four African Development Bank (AfDB) and World Bank projects.
+- **COVID-19 (2020–2021) delayed fieldwork, supply chains and contractor mobilisation** in at least four projects.
+- **Project-specific shocks added more delay:** land acquisition in irrigation (two years in one project), UK aid budget cuts, and a 2024 suspension of Enable Youth over misconduct allegations.
+- **The tracker shows the shortfalls for Enable Youth and the irrigation project.** For the emergency food project (AEFPF-K) it partly hides them: one indicator shows 248% where the completion report shows about 24–30%, and seed figures disagree with the report.
+- **The Water Security project has no usable tracker figures.** Its reports show 60–79% of its irrigation targets.
 
-### T1. Slow procurement, weak financial management and late payments
-- **Kenya Small-scale Irrigation & Value Addition (AfDB)**, Project Completion Report, p.13–14 (endline, 2026; n not reported). Slow procurement and weak contract management caused delays. Audits found payments made before works were certified complete. The report says these problems "contributed to the underachievement of some key targets."
-- **Kenya Water Security & Climate Resilience Project, P117635 (World Bank)**, Implementation Completion and Results Report, p.26 (endline, 2025; n not reported). Payments were delayed through the National Treasury and two parallel funding streams. Contractors ran short of cash, filed claims, and timelines were extended.
+## 1. Slow government, procurement and fiduciary processes
 
-### T2. Weak implementing capacity and coordination (national, county, between agencies)
-- **AEFPF-K food production facility (AfDB)**, Project Completion Report, p.12 (endline, 2024; n not reported). Signing and start-up were delayed during the change of government. Coordination between the National Treasury and the Ministry of Agriculture was difficult.
-- **Small-scale Irrigation (AfDB)**, Project Completion Report, p.13 (endline, 2026; n not reported). National and county capacity was limited, and coordination across counties was "suboptimal."
-- **GW4R groundwater programme (FCDO 300808)**, evaluation report, June 2026 (other, 2026; n not reported). Overly complex institutions and poor coordination meant the first construction began only three years into the programme. *This is a water programme, not agriculture.*
+- **Small-scale Irrigation and Value Addition Project:** "Procurement cycles were slow, and contract management was weak, leading to cost inefficiencies and implementation delays." Auditors also found payments for uncertified works and late audited statements ([Project Completion Report, p. 13, endline 2026](https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-smallscale_irrigation_agriculture_value_chain_development-_p-ke-aaz-009-pcr-octobre_2026.pdf#page=13)).
+- **AEFPF-K:** the government signed the loan agreement 10 months late, "primarily due to the political transition following the general" election ([Project Completion Report, p. 7, endline 2024](https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-_african_emergency_food_production_facility-kenya_aefpf-k-_p-ke-a00-002-pcr-november_2024.pdf#page=7)).
+- **Enable Youth:** the project was approved in January 2018 but became effective only in November 2018 because ratification was slow, and procurement started only in 2019 ([Implementation Progress Report, June 2025, p. 2, monitoring](https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-_enable_youth_kenya-_p-ke-aaz-014-ipr-june_2025.pdf#page=2)).
+- **Water Security and Climate Resilience Project:** the review lists poor feasibility studies, procurement delays and complex implementation arrangements among the causes the project unit could influence ([Implementation Completion Report Review, p. 28, endline 2026](https://documents.worldbank.org/curated/en/099051526122584470/pdf/P117635-9bf7728d-7c1c-44c3-ba0a-c460082a1291.pdf#page=28)).
 
-### T3. Land acquisition and compensation
-- **Water Security project (World Bank)**, Implementation Completion Report Review, p.31 (endline, 2026; n not reported). Land acquisition was not identified as a risk at design and delayed the project by two years.
-- **Same project**, Implementation Completion and Results Report, p.26 (endline, 2025; n not reported). Disputes over compensation and only a two-month window between cropping seasons slowed construction.
-- *This comes from one project only, so it is not a pattern.*
+## 2. COVID-19
 
-### T4. Slow start-up, design and sequencing
-- **AgriGRADE (Netherlands)**, annual report 2024, p.64 and p.24 (other, 2025; n not reported). The inception phase took 6 months instead of 2. Because steps run in sequence, the delays compounded. *The project covers Kenya and Tanzania, and this passage doesn't say which country.*
-- **Enable Youth (AfDB)**, progress report June 2025, p.3 (other, 2025; n not reported). Start-up delays, problems with the incubation and training consultancy, and a project suspension.
-- **CASA smallholder programme (FCDO 205118)**, annual review Feb 2026 (monitoring, 2026; n not reported). Kenya's first-year underspend was partly due to start-up delays.
+- **Enable Youth:** "the implementation pace was negatively affected by the COVID 19 pandemic in both 2020 and 2021" ([IPR June 2025, p. 2](https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-_enable_youth_kenya-_p-ke-aaz-014-ipr-june_2025.pdf#page=2)).
+- **Water Security project:** COVID-19 delayed supply chains and contractor mobilisation ([ICR Review, p. 28](https://documents.worldbank.org/curated/en/099051526122584470/pdf/P117635-9bf7728d-7c1c-44c3-ba0a-c460082a1291.pdf#page=28)).
+- **Commercial Agriculture for Smallholders and Agribusiness (CASA, multi-country including Kenya):** technical assistance was "delayed due to COVID-19 disruptions" ([Annual review D0001230, Sept 2022, monitoring](http://iati.fcdo.gov.uk/iati_documents/D0001230.odt)). A Foreign, Commonwealth & Development Office (FCDO) research portfolio covering Kenya needed no-cost extensions for COVID delays ([Annual review D0003260, July 2023, monitoring](http://iati.fcdo.gov.uk/iati_documents/D0003260.odt)).
 
-### T5. Outside shocks (COVID-19, supply problems, a donor budget cut, weather)
-- **Enable Youth (AfDB)**, progress reports 2024–25 (other; n not reported). Incubation and training were delayed by COVID-19.
-- **Mount Kenya III irrigation (KfW)**, ex-post evaluation, p.17 (ex-post, 2020; n not reported). COVID closed markets and some harvests rotted. *Most of this evaluation's data are from 2019.*
-- **AEFPF-K (AfDB)**, progress report Nov 2024, p.4 (other, 2024; n not reported). Sunflower planting was delayed by imports.
-- **CASA (FCDO)**, annual review June 2021 (monitoring, 2021; n not reported). An output was missed because of FCDO's budget cut in September 2020. *The programme covers several countries.*
-- Weather and climate appear in these documents mainly as risks in risk registers (AEFPF-K, AgriGRADE), not as the stated cause of a missed target.
+## 3. Land acquisition and compensation (irrigation)
 
-### T6. Input-delivery design and gaps in monitoring data
-- **AEFPF-K (AfDB)**, Project Completion Report, p.13 (endline, 2024; n not reported). Leaving private agro-dealers out made fertilizer distribution less efficient and less well targeted.
-- **AEFPF-K (AfDB)**, progress report Nov 2024, p.5 (other, 2024; n not reported). Several indicators are marked "No data reported."
-- **Water Security project (World Bank)**, Completion Report Review, p.10 (endline, 2026; n not reported). Physical progress was poorly measured, and the indicators "remain output-oriented."
+- **Water Security project:** "land acquisition and related processes would delay the project by two years". This risk had not been identified at design ([ICR Review, p. 31, endline 2026](https://documents.worldbank.org/curated/en/099051526122584470/pdf/P117635-9bf7728d-7c1c-44c3-ba0a-c460082a1291.pdf#page=31)).
+- Farmers were unclear about compensation, which led to opposition. Crop compensation had no dedicated funding, which held up construction ([Implementation Completion and Results Report, pp. 26 and 33, endline 2025](https://documents.worldbank.org/curated/en/099122425102515384/pdf/BOSIB-24e62aba-6021-41bf-82e8-bc2d425ba9ef.pdf#page=33)).
 
-## 2. Which donors' documents report each theme
+## 4. Donor budget cuts and uncertainty
 
-| Theme | AfDB | World Bank | FCDO | Netherlands | KfW |
-|---|:-:|:-:|:-:|:-:|:-:|
-| T1 Procurement, finance, payments | ✓ | ✓ | | | |
-| T2 Capacity and coordination | ✓ | ✓ | ✓ (water) | | |
-| T3 Land acquisition | | ✓ | | | |
-| T4 Start-up and sequencing | ✓ | | ✓ | ✓ (KE/TZ) | |
-| T5 Outside shocks | ✓ | | ✓ (multi-country) | (risk only) | ✓ |
-| T6 Delivery model and data gaps | ✓ | ✓ | | | |
+- **CASA:** 2021 UK aid cuts and deferred budgets meant that approved second-cohort business plans could not be signed ([Annual review D0001230, Sept 2022](http://iati.fcdo.gov.uk/iati_documents/D0001230.odt)). By 2026, a Year 1 underspend was blamed on start-up delays and inaccurate forecasting ([Annual review S20511835, Feb 2026, monitoring](http://iati.fcdo.gov.uk/iati_documents/S20511835.odt)).
+- **FCDO research portfolio:** planned investments were "put on hold indefinitely" after the 2020/21 aid contraction ([Annual review 58690385, Dec 2020](http://iati.fcdo.gov.uk/iati_documents/58690385.odt)).
 
-*A tick means the theme appears in that donor's documents. It does not measure how common the theme is.*
+## 5. Suspension, design and partner issues
 
-## 3. Tracker figures checked against the reports
+- **Enable Youth:** all activities at the youth agribusiness incubation centres and the Agricultural Finance Corporation (AFC) were suspended in April 2024 over allegations of sexual exploitation and extortion ([IPR June 2025, p. 2](https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-_enable_youth_kenya-_p-ke-aaz-014-ipr-june_2025.pdf#page=2)).
+- **AEFPF-K:** the fertilizer trade guarantee through the AFC "was not implemented". Seed targets were missed because private suppliers handled seed delivery ([PCR, p. 6](https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-_african_emergency_food_production_facility-kenya_aefpf-k-_p-ke-a00-002-pcr-november_2024.pdf#page=6)).
+- **AgriGRADE (Kenya and Tanzania):** in the project's step-by-step design, slow partner recruitment and farmer organisation assessments delayed every later step ([AgriGRADE annual report 2024, p. 24](https://aidstream.s3.us-west-2.amazonaws.com/documents/Annual-report-2024-AgriGRADE-20250628070612.pdf#page=24)).
 
-### Kenya Small-scale Irrigation & Value Addition (AfDB, 46002-P-KE-AAZ-009)
-*Every tracker period runs from 2015, so each figure includes pre-2020 results.*
+## Do the indicators show the shortfalls?
 
-| Indicator | Tracker target / actual / % | Report figure (cited) | Match? | Figure used |
-|---|---|---|---|---|
-| New irrigation area (ha) | 1,644 / 1,326 / 80.7% | No row of its own. Completion Report p.3 (endline 2026): 2,283 ha of 2,567 ha (89%) for new and rehabilitated land combined | Partly. 2,283 equals 1,326 + 957, so the actual fits, but the implied target (1,610) does not | Report: 2,283 of 2,567 ha (89%), combined |
-| Rehabilitated irrigation area (ha) | 957 / 957 / 100% | Completion Report p.5: 957 of 957 | Yes | 957 / 957 |
-| Beneficiary households | 330,942 / 330,942 / 100% | Progress report Dec 2024 p.4: 179,349 of 330,942. Completion Report p.3: 161,104 reached by the irrigation component | **No** | Report: 179,349 of 330,942 (about 54%, own ratio; the report's own % column doesn't match it). The tracker appears to copy the target as the actual |
-| Agro-market centres | 11 / 11 / 100% | Not found in the reports | Can't verify | Not used |
+| Project / indicator | Tracker says | Reports say | Verdict |
+|---|---|---|---|
+| Enable Youth: jobs created | 800 of 8,000 (10%), 2018–2026 ([activity page](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-KE-AAZ-014)) | Rated "significant delays" ([IPR June 2025, p. 3](https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-_enable_youth_kenya-_p-ke-aaz-014-ipr-june_2025.pdf#page=3)) | **Shows shortfall** |
+| Enable Youth: youth agribusinesses established | 200 of 1,200 (16.7%) | 200 of 1,200 (16.67%), same source | **Matches** |
+| Small-scale Irrigation: new irrigation area | 1,326 of 1,644 ha (80.7%) ([activity page](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-KE-AAZ-009)) | Land development 2,283 of 2,567 ha (89%); 11 of 12 schemes ([PCR, p. 3](https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-smallscale_irrigation_agriculture_value_chain_development-_p-ke-aaz-009-pcr-octobre_2026.pdf#page=3)) | **Shows shortfall.** These may be different measures; check which one the logframe uses |
+| Small-scale Irrigation: maize yield | 14.4 of 15 t/ha (96%) | 2.5 → 14.4 t/ha (PCR, p. 3) | **Matches** |
+| AEFPF-K: farmers receiving certified seeds | 3,228,491 of 1,300,000 (**248%**) ([activity page](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-KE-A00-002)) | 3,228,491 is the government's national e-voucher registration figure. The project's own count is 389,080 farmers, "way below the end-target" ([PCR, p. 5](https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-_african_emergency_food_production_facility-kenya_aefpf-k-_p-ke-a00-002-pcr-november_2024.pdf#page=5)) | **Hides shortfall**: the tracker uses a national figure |
+| AEFPF-K: farmers registered | 389,080 of 1,300,000 (29.9%) | Same figure; the report prints 24.09% (PCR, p. 5) | **Shows shortfall**; the report's percentage looks miscalculated |
+| AEFPF-K: fertilizer distributed | 293,442 of 600,000 t (48.9%) | Final figure 341,651 MT (56.7%) (PCR, p. 6) | **Shows shortfall.** Use the report's final figure |
+| AEFPF-K: certified seed distributed | 20,081 of 35,000 t (57%); 1,000 of 2,000 t (50%) | 962.5 MT vs 20,000 MT target (PCR, p. 6) | **Understates shortfall.** The figures disagree; prefer the report |
+| AEFPF-K: AFC finance to private sector | 0 of $10m | Guarantee "not implemented" (PCR, p. 6) | **Shows shortfall** (confirmed 0) |
+| AEFPF-K: extension workers trained | 0 of 4,000 | "Missing data" (PCR, p. 6) | **Not a valid zero**: nothing was reported |
+| Water Security and Climate Resilience | No usable figures: all 25 indicators have placeholder 1900 dates, zero targets or text values ([activity page](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XI-IATI-WBTF-P117635)) | 2,457 of 3,095 ha irrigated (79%; 60% of original target); 8,142 of 11,133 farmers (73%) ([ICR Review, p. 10](https://documents.worldbank.org/curated/en/099051526122584470/pdf/P117635-9bf7728d-7c1c-44c3-ba0a-c460082a1291.pdf#page=10)) | **Tracker can't show it**; use the reports |
 
-### AEFPF-K food production facility (AfDB, 46002-P-KE-A00-002)
-*There is no baseline for these indicators.*
+Caveats:
+- The Enable Youth and Small-scale Irrigation tracker periods start in 2018 and 2015. Their figures include results from before 2020.
+- AEFPF-K has no published baselines, so its percentages assume a starting point of zero.
+- CASA and AgriGRADE report delays but have no Kenya indicators in the tracker.
 
-| Indicator | Tracker target / actual / % | Report figure (cited) | Match? | Figure used |
-|---|---|---|---|---|
-| Certified seed to vulnerable farmers (t) | 2,000 / 1,000 / 50% | Progress report Apr 2024 p.4: 1,000 of 2,000. Same table notes only 962.5 MT of seed distributed nationally, 695 MT attributed to the project | Yes | 1,000 of 2,000 |
-| Fertilizer through e-voucher (t) | 600,000 / 293,442 / 48.9% | Completion Report p.5 (endline 2024): table gives 293,442 of 600,000; the text says 341,651 MT, 57%. Progress report Apr 2024 p.6: 179,442 MT | Actual matches; the reports contradict each other | 293,442 of 600,000 (Completion Report table). Between about half and 57% of target either way |
-| Farmers receiving certified seed | 1.3m / 3,228,491 / 248% | Progress report Nov 2024 p.4: 3,228,491 is the number *registered on the e-voucher system*. Actual beneficiaries were 539,096, of whom 389,080 are attributed to the project, "way below the end-target" | **No** (the tracker figure measures something else) | Report: 389,080 of 1.3m (about 30%, own ratio) |
-| Extension workers trained | 4,000 / 0 / 0% | Progress report Nov 2024 p.5: "No data reported" | Can't verify (0 means not reported) | No shortfall stated |
+## Sources
 
-### Enable Youth (AfDB, 46002-P-KE-AAZ-014)
-*Every tracker period runs from 2018, so each figure includes pre-2020 results.*
-
-| Indicator | Tracker target / actual / % | Report figure (cited) | Match? | Figure used |
-|---|---|---|---|---|
-| Jobs created | 8,000 / 800 / 10% | Progress report Oct 2025 p.3: 800 of 8,000 (10%) | Yes | 800 of 8,000 |
-| Youth agribusinesses established | 1,200 / 200 / 16.7% | Progress report Oct 2025 p.3: 200 of 1,200 | Yes | 200 of 1,200 |
-| Trainees in incubation programme | 1,250 / 1,250 / 100% | Progress reports Dec 2024 and Jun 2025 p.4: 0 of 1,250 | **No** | Report: 0 as of June 2025. This row was not seen in the Oct 2025 report, so it may have been updated since |
-| Finance leveraged through risk guarantee fund ($m) | 50 / 50 / 100% | Progress report Oct 2025 p.4: 50 of 50, "Completed." The June 2025 report showed 0 | Yes (latest) | 50 of 50 |
-
-## 4. Cited projects with no usable tracker figures
-
-The World Bank Water Security project is in the tracker, but none of its 25 indicators is usable: each period has a placeholder end date of 1900, and target and actual are 0 or missing (nothing was reported). The other projects below returned no tracker indicators when searched by name or code. These are the figures their own reports state:
-
-- **Water Security & Climate Resilience (World Bank, P117635).** Completion Report Review p.10–11 (endline, 2026):
-  - 2,457 ha irrigated, 79% of the revised target and 60% of the original.
-  - 8,142 farmers reached, 73% of the revised target.
-  - Crops marketed worth $7.3m against $11.37m (Completion Report p.66, 64%). The original target was $30m.
-- **AgriGRADE (Netherlands).** Annual report 2024 p.8: 56 of 90 selected farmer organisations assessed in 2024. *This covers Kenya and Tanzania combined.*
-- **CASA (FCDO 205118).** Annual review Feb 2026: CASA Kenya "met or exceeded all output targets."
-- **Mount Kenya III (KfW).** Ex-post evaluation p.9 (2020, data from 2019):
-  - 561 ha irrigated against 544 ha designed.
-  - Cropping intensity of 201–202% against a 220% target ("almost fulfilled").
-- **GW4R groundwater (FCDO 300808).** No achievement-against-target figures found.
-
-## 5. How strong the evidence is
-
-- **Coverage:** 3 of 9 cited projects had usable tracker data, all AfDB. The reports confirmed 6 of the 12 tracker figures. Three disagreed with the reports, and in each case the tracker overstated progress. Three could not be checked.
-- **Reasons (themes): moderate.** They come up again and again in endline reports from several donors, but most of the detail is from AfDB and the World Bank. These are donors' own reports, with no beneficiary data and no sample sizes.
-- **Size of the shortfalls: limited.** Only the World Bank water project (independently reviewed) and AEFPF-K have clear endline figures, and AEFPF-K's own reports contradict each other. Elsewhere the tracker either can't be checked or overstates achievement.
-- **Gaps:**
-  - No focus groups, interviews or surveys turned up, so there is nothing on how farmers experienced the delays.
-  - No figures broken down by gender, youth or county.
-  - Several other donors don't appear in these results, including IFAD, the EU, USAID and FAO. GIZ's Western Kenya projects are in the index but didn't come up.
-  - The only ex-post evaluation (KfW) mostly covers years before 2020.
-  - The places covered are the ASAL (arid and semi-arid) counties, Lower Nzoia/Busia, Makueni/Kitui and Mount Kenya; northern Kenya appears only through the water programme.
+- AfDB, Small-scale Irrigation and Value Addition Project: Project Completion Report (endline, 2026), pp. 3, 13. https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-smallscale_irrigation_agriculture_value_chain_development-_p-ke-aaz-009-pcr-octobre_2026.pdf
+- AfDB, AEFPF-K: Project Completion Report (endline, 2024), pp. 5–7. https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-_african_emergency_food_production_facility-kenya_aefpf-k-_p-ke-a00-002-pcr-november_2024.pdf
+- AfDB, AEFPF-K: Implementation Progress Report, April 2024 (monitoring), pp. 3–6. https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya_-_african_emergency_food_production_facility_aefpf-k_-_p-ke-a00-002_-_ipr_april_2024.pdf
+- AfDB, Enable Youth Kenya: Implementation Progress Report, June 2025 (monitoring), pp. 2–3. https://www.afdb.org/sites/default/files/documents/projects-and-operations/kenya-_enable_youth_kenya-_p-ke-aaz-014-ipr-june_2025.pdf
+- World Bank, Water Security and Climate Resilience Project: Implementation Completion Report Review (endline, 2026), pp. 10, 28, 31. https://documents.worldbank.org/curated/en/099051526122584470/pdf/P117635-9bf7728d-7c1c-44c3-ba0a-c460082a1291.pdf
+- World Bank, Water Security and Climate Resilience Project: Implementation Completion and Results Report (endline, 2025), pp. 26, 33. https://documents.worldbank.org/curated/en/099122425102515384/pdf/BOSIB-24e62aba-6021-41bf-82e8-bc2d425ba9ef.pdf
+- FCDO, CASA Annual review D0001230 (Sept 2022, monitoring). http://iati.fcdo.gov.uk/iati_documents/D0001230.odt
+- FCDO, CASA Annual review S20511835 (Feb 2026, monitoring). http://iati.fcdo.gov.uk/iati_documents/S20511835.odt
+- FCDO, Annual review 58690385, programme 204420 (Dec 2020, monitoring). http://iati.fcdo.gov.uk/iati_documents/58690385.odt
+- FCDO, Annual review D0003260, programme 204420 (July 2023, monitoring). http://iati.fcdo.gov.uk/iati_documents/D0003260.odt
+- AgriGRADE annual report 2024, p. 24. https://aidstream.s3.us-west-2.amazonaws.com/documents/Annual-report-2024-AgriGRADE-20250628070612.pdf
+- IATI activity pages: [46002-P-KE-AAZ-009](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-KE-AAZ-009), [46002-P-KE-A00-002](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-KE-A00-002), [46002-P-KE-AAZ-014](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=46002-P-KE-AAZ-014), [XI-IATI-WBTF-P117635](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XI-IATI-WBTF-P117635)
